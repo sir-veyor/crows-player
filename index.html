@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Crows Player</title>
+<meta name="description" content="Character sheet, inventory, dice and rules for Crows players.">
+<meta name="theme-color" content="#111315">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="top"><button id="back" class="iconbtn" aria-label="Back" hidden>‹</button><div id="title">Crows</div><span class="sp"></span><button id="diceBtn" class="iconbtn" aria-label="Quick dice">🎲</button></header>
+<main id="main"></main>
+<nav id="tabs" hidden>
+  <a href="#/c/sheet" data-tab="sheet"><span>🧍</span>Sheet</a>
+  <a href="#/c/gear" data-tab="gear"><span>🎒</span>Gear</a>
+  <a href="#/c/roll" data-tab="roll"><span>🎲</span>Roll</a>
+  <a href="#/c/rules" data-tab="rules"><span>📕</span>Rules</a>
+  <a href="#/c/more" data-tab="more"><span>☰</span>More</a>
+</nav>
+<div id="scrim" hidden></div>
+<section id="sheet" hidden><div class="shead"><div class="grab"></div><button id="sheetX" class="iconbtn" aria-label="Close">✕</button></div><div id="sheetBody"></div></section>
+<div id="toast"></div>
+<script src="data.js"></script>
+<script src="core.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
